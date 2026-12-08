@@ -1,0 +1,8 @@
+{
+  "name": "طاووس",
+  "description": "پیش‌نمایش فروشگاه اینترنتی طاووس— فروش آنلاین انواع پوشاک وارداتی زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
